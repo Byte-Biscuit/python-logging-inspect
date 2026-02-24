@@ -1,0 +1,44 @@
+2026-02-24 21:49:04.635 [DEBUG   ] log_inspect_level1.py:7 - This is a debug message from level1.
+2026-02-24 21:49:04.635 [INFO    ] log_inspect_level1.py:8 - This is an info message from level1.
+2026-02-24 21:49:04.635 [WARNING ] log_inspect_level1.py:9 - This is a warning message from level1.
+2026-02-24 21:49:04.635 [ERROR   ] log_inspect_level1.py:10 - This is an error message from level1.
+2026-02-24 21:49:04.636 [CRITICAL] log_inspect_level1.py:11 - This is a critical message from level1.
+2026-02-24 21:49:04.636 [DEBUG   ] log_inspect_level2.py:7 - This is a debug message from level2.
+2026-02-24 21:49:04.636 [INFO    ] log_inspect_level2.py:8 - This is an info message from level2.
+2026-02-24 21:49:04.636 [WARNING ] log_inspect_level2.py:9 - This is a warning message from level2.
+2026-02-24 21:49:04.636 [ERROR   ] log_inspect_level2.py:10 - This is an error message from level2.
+2026-02-24 21:49:04.636 [CRITICAL] log_inspect_level2.py:11 - This is a critical message from level2.
+2026-02-24 21:49:04.636 [DEBUG   ] log_inspect_level3.py:8 - This is a debug message from level3.
+2026-02-24 21:49:04.637 [INFO    ] log_inspect_level3.py:9 - This is an info message from level3.
+2026-02-24 21:49:04.637 [WARNING ] log_inspect_level3.py:10 - This is a warning message from level3.
+2026-02-24 21:49:04.637 [ERROR   ] log_inspect_level3.py:11 - This is an error message from level3.
+2026-02-24 21:49:04.637 [CRITICAL] log_inspect_level3.py:12 - This is a critical message from level3.
+2026-02-24 21:49:04.637 [INFO    ] inspect.py:25 - ---------------------------------------- Set logging level to WARNING --------------------
+2026-02-24 21:49:04.637 [WARNING ] log_inspect_level1.py:9 - This is a warning message from level1.
+2026-02-24 21:49:04.638 [ERROR   ] log_inspect_level1.py:10 - This is an error message from level1.
+2026-02-24 21:49:04.638 [CRITICAL] log_inspect_level1.py:11 - This is a critical message from level1.
+2026-02-24 21:49:04.638 [WARNING ] log_inspect_level2.py:9 - This is a warning message from level2.
+2026-02-24 21:49:04.638 [ERROR   ] log_inspect_level2.py:10 - This is an error message from level2.
+2026-02-24 21:49:04.638 [CRITICAL] log_inspect_level2.py:11 - This is a critical message from level2.
+2026-02-24 21:49:04.638 [WARNING ] log_inspect_level3.py:10 - This is a warning message from level3.
+2026-02-24 21:49:04.639 [ERROR   ] log_inspect_level3.py:11 - This is an error message from level3.
+2026-02-24 21:49:04.639 [CRITICAL] log_inspect_level3.py:12 - This is a critical message from level3.
+2026-02-24 21:49:04.639 [WARNING ] inspect.py:32 - ---------------------------------------- Disable level2 loggers --------------------
+2026-02-24 21:49:04.639 [WARNING ] log_inspect_level1.py:9 - This is a warning message from level1.
+2026-02-24 21:49:04.639 [ERROR   ] log_inspect_level1.py:10 - This is an error message from level1.
+2026-02-24 21:49:04.639 [CRITICAL] log_inspect_level1.py:11 - This is a critical message from level1.
+2026-02-24 21:49:04.639 [WARNING ] log_inspect_level3.py:10 - This is a warning message from level3.
+2026-02-24 21:49:04.639 [ERROR   ] log_inspect_level3.py:11 - This is an error message from level3.
+2026-02-24 21:49:04.640 [CRITICAL] log_inspect_level3.py:12 - This is a critical message from level3.
+2026-02-24 21:49:04.640 [WARNING ] inspect.py:41 - ---------------------------------------- Set level2 parent logger to ERROR --------------------
+2026-02-24 21:49:04.640 [WARNING ] log_inspect_level1.py:9 - This is a warning message from level1.
+2026-02-24 21:49:04.640 [ERROR   ] log_inspect_level1.py:10 - This is an error message from level1.
+2026-02-24 21:49:04.640 [CRITICAL] log_inspect_level1.py:11 - This is a critical message from level1.
+2026-02-24 21:49:04.640 [ERROR   ] log_inspect_level2.py:10 - This is an error message from level2.
+2026-02-24 21:49:04.641 [CRITICAL] log_inspect_level2.py:11 - This is a critical message from level2.
+2026-02-24 21:49:04.641 [ERROR   ] log_inspect_level3.py:11 - This is an error message from level3.
+2026-02-24 21:49:04.641 [CRITICAL] log_inspect_level3.py:12 - This is a critical message from level3.
+2026-02-24 21:49:04.641 [ERROR   ] inspect.py:53 - ---------------------------------------- Set Root Logger to CRITICAL --------------------
+2026-02-24 21:49:04.641 [CRITICAL] log_inspect_level1.py:11 - This is a critical message from level1.
+2026-02-24 21:49:04.641 [CRITICAL] log_inspect_level2.py:11 - This is a critical message from level2.
+2026-02-24 21:49:04.642 [CRITICAL] log_inspect_level3.py:12 - This is a critical message from level3.
